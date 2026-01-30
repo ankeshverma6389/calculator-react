@@ -1,0 +1,52 @@
+.calculator {
+    background-color: rgba(12, 44, 09, .3);
+    width: 200px;
+    border: 1px solid wheat;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin: 12% 30% 20% 20%;
+    margin-left: 4rem;
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+}
+
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 2rem;
+    margin: 2rem 0 2rem 2rem;
+    background-image: url(https://media.istockphoto.com/id/1279106704/photo/defocused-illuminated-background.jpg?s=612x612&w=is&k=20&c=kwUY-iMnb0tPaPMDYK1Nc6yAkXOsyhNGqR2x_IYKuxs=);
+}
+
+input {
+    border-radius: 10%;
+    padding: 1.4rem;
+    outline: none;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.button {
+    border-radius: 10px;
+    margin: 2px;
+    width: 45px;
+    height: 45px;
+    box-shadow: 1px 1px 2px rgb(12, 125, 50);
+}
+
+.button:hover {
+    color: greenyellow;
+    background-color: rgb(192, 17, 17);
+}
